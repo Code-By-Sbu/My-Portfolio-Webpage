@@ -1,0 +1,154 @@
+body 
+{
+  background-image: url(Pics/wallpaper.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;        
+  background-position: center;   
+  margin: 0;
+  min-height: 100vh;             
+}
+
+/* navbar container */
+.navbar 
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d1117;
+  padding: 0.8rem 2rem;
+  border-bottom: 1px solid rgba(0, 229, 255, 0.12);
+}
+
+/* logo */
+.logo 
+{
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #E6F7FF;
+  text-transform: uppercase;
+}
+.logo span 
+{
+  color: #00E5FF; /*LOGO*/
+}
+
+/* Nav */
+.nav-links 
+{
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a 
+{
+  color: #E6F7FF;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+.nav-links a:hover 
+{
+  color: #00E5FF;
+}
+
+
+.resume-btn 
+{
+  color: #fff;
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+
+}
+
+.resume-btn:hover 
+{
+  background: black;
+  transform: translateY(-2px);
+}
+
+/*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Body~~~~~~~~~~~~~~~~~~~~~~~~~*/
+
+.intro 
+{
+  align-items: center;
+  gap: 20px;
+  margin: auto;
+  padding: 20px;
+  max-width: 700px;
+  color: white;
+}
+
+.intro img 
+{
+  display: block;       
+  margin: 20px auto;    
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+h2 span
+{
+  color: #00E5FF;
+  font-size: 62px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#particles-js {
+  position: fixed;       /* makes it cover entire screen */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;          /* full height of screen */
+  z-index: -1;           /* send it behind everything */
+  background: transparent; /* no solid background */
+}
